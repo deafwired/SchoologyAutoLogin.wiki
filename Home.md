@@ -1,0 +1,1 @@
+Hey. I'm making this so you figure out how to make it run automatically, I'm too dumb to figure out another way so just follow along to see how to set it up.
