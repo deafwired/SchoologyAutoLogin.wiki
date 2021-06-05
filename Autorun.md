@@ -1,0 +1,1 @@
+autorunning the program every weekday
