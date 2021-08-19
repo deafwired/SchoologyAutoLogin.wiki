@@ -1,0 +1,1 @@
+# [guide](https://github.com/DeathWired/SchoologyAutoLogin/wiki/setup) here
